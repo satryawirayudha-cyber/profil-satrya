@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satria Wira Yudha | Ruang Personal & Portofolio Estetik</title>
+  
+  <!-- Meta SEO & Vercel Preview -->
+  <meta name="description" content="Website profil pribadi Satria Wira Yudha bertema biru cerah, santai, dan estetik. Menampilkan perjalanan belajar, keahlian, dan ruang interaksi ramah.">
+  <meta name="author" content="Satria Wira Yudha">
+  <meta name="theme-color" content="#3b82f6">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0f7ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="selection:bg-blue-200 selection:text-blue-900 flex flex-col min-h-screen">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-50 glass-nav transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo / Nama Identitas -->
+        <a href="#home-page" data-page="home-page" class="nav-link group flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl overflow-hidden ring-2 ring-blue-400/40 shadow-md shadow-blue-500/20 group-hover:scale-105 transition transform flex-shrink-0">
+            <img src="assets/profile.jpg" alt="Satria Wira Yudha" class="w-full h-full object-cover object-top">
+          </div>
+          <div class="flex flex-col">
+            <span class="heading-font font-bold text-lg text-slate-800 tracking-tight group-hover:text-blue-600 transition">
+              Satria Wira Yudha
+            </span>
+            <span class="text-[11px] text-blue-500 font-medium tracking-wider uppercase">
+              Profil & Portofolio Personal
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center p-1.5 rounded-full bg-slate-100/70 border border-sky-100/80 shadow-inner">
+          <a href="#home-page" data-page="home-page" class="nav-link px-5 py-2 rounded-full text-sm font-medium transition duration-200 flex items-center gap-2">
+            <i data-lucide="home" class="w-4 h-4"></i>
+            Halaman Utama
+          </a>
+          <a href="#profile-page" data-page="profile-page" class="nav-link px-5 py-2 rounded-full text-sm font-medium transition duration-200 flex items-center gap-2">
+            <i data-lucide="user" class="w-4 h-4"></i>
+            Profil Diri
+          </a>
+          <a href="#contact-page" data-page="contact-page" class="nav-link px-5 py-2 rounded-full text-sm font-medium transition duration-200 flex items-center gap-2">
+            <i data-lucide="message-square" class="w-4 h-4"></i>
+            Kontak & Pesan
+          </a>
+        </nav>
+
+        <!-- Right Action Button -->
+        <div class="hidden md:flex items-center gap-3">
+          <button id="share-profile-btn" class="px-4 py-2 text-sm font-medium text-blue-700 bg-blue-50 hover:bg-blue-100/80 border border-blue-200/60 rounded-xl transition flex items-center gap-2 shadow-sm">
+            <i data-lucide="share-2" class="w-4 h-4"></i>
+            Bagikan
+          </button>
+        </div>
+
+        <!-- Mobile Menu Hamburger -->
+        <div class="md:hidden flex items-center">
+          <button id="mobile-menu-btn" class="p-2.5 rounded-xl bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200/60 transition" aria-label="Buka Menu">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-5 bg-white/95 backdrop-blur-md border-b border-sky-100 shadow-lg">
+      <div class="flex flex-col gap-2">
+        <a href="#home-page" data-page="home-page" class="nav-link px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-blue-50 flex items-center gap-3">
+          <i data-lucide="home" class="w-4 h-4 text-blue-600"></i>
+          Halaman Utama
+        </a>
+        <a href="#profile-page" data-page="profile-page" class="nav-link px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-blue-50 flex items-center gap-3">
+          <i data-lucide="user" class="w-4 h-4 text-blue-600"></i>
+          Profil Diri
+        </a>
+        <a href="#contact-page" data-page="contact-page" class="nav-link px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-blue-50 flex items-center gap-3">
+          <i data-lucide="message-square" class="w-4 h-4 text-blue-600"></i>
+          Kontak & Pesan
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTAINER ================= -->
+  <main class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+
+    <!-- =================================================== -->
+    <!-- 1. HALAMAN UTAMA (BERANDA)                          -->
+    <!-- =================================================== -->
+    <section id="home-page" class="page-view active space-y-12">
+      
+      <!-- Hero Banner -->
+      <div class="glass-card rounded-3xl p-8 sm:p-12 relative overflow-hidden">
+        <!-- Background Ambient Circles -->
+        <div class="absolute -top-16 -right-16 w-72 h-72 rounded-full bg-blue-300/20 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-16 -left-16 w-72 h-72 rounded-full bg-sky-200/30 blur-3xl pointer-events-none"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+          
+          <!-- Text Introduction -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200/70 text-blue-700 text-xs font-semibold uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-blue-500 animate-ping"></span>
+              <span id="dynamic-greeting">Selamat Datang</span>, Saya Satria Wira Yudha
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-800 tracking-tight leading-tight">
+              Membangun Ide dengan <span class="bg-gradient-to-r from-blue-600 via-sky-600 to-indigo-600 bg-clip-text text-transparent">Kreativitas</span> & Sentuhan Estetik.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+              Halo! Senang Anda berkunjung. Saya <strong>Satria Wira Yudha</strong> — laman ini adalah tempat saya mendokumentasikan minat, proses belajar, dan karya digital yang saya tekuni dalam suasana biru yang santai serta bersahaja.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <button data-navigate="profile-page" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-blue-600 to-sky-500 text-white font-medium text-sm shadow-md shadow-blue-500/25 hover:shadow-lg hover:shadow-blue-500/35 hover:-translate-y-0.5 transition duration-200 flex items-center gap-2">
+                <span>Kenali Profil Saya</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+              <button data-navigate="contact-page" class="px-6 py-3.5 rounded-2xl bg-white text-slate-700 font-medium text-sm border border-sky-200/80 hover:bg-blue-50/50 hover:text-blue-600 hover:-translate-y-0.5 transition duration-200 flex items-center gap-2">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>Tinggalkan Sapaan</span>
+              </button>
+            </div>
+
+            <!-- Quick Key Takeaways -->
+            <div class="pt-6 grid grid-cols-3 gap-3 border-t border-sky-100">
+              <div class="p-3 rounded-xl bg-blue-50/50 border border-blue-100/60">
+                <span class="block text-xl font-bold text-blue-700">100%</span>
+                <span class="text-xs text-slate-500">Antusias Belajar</span>
+              </div>
+              <div class="p-3 rounded-xl bg-blue-50/50 border border-blue-100/60">
+                <span class="block text-xl font-bold text-blue-700">Fokus</span>
+                <span class="text-xs text-slate-500">Kualitas & Estetika</span>
+              </div>
+              <div class="p-3 rounded-xl bg-blue-50/50 border border-blue-100/60">
+                <span class="block text-xl font-bold text-blue-700">Terbuka</span>
+                <span class="text-xs text-slate-500">Ide & Diskusi Positif</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Image & Photo Avatar Column -->
+          <div class="lg:col-span-5 flex flex-col items-center justify-center relative">
+            <div class="relative w-full max-w-sm">
+              
+              <!-- Frame Foto Personal Estetik -->
+              <div class="rounded-3xl p-3 bg-gradient-to-b from-blue-200/80 via-white to-sky-100 shadow-xl blue-glow">
+                <div class="rounded-2xl overflow-hidden bg-slate-100 relative aspect-square flex items-center justify-center group">
+                  <img 
+                    src="assets/profile.jpg" 
+                    alt="Foto Profil Satria Wira Yudha" 
+                    class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-105"
+                  >
+                  <!-- Soft subtle overlay border -->
+                  <div class="absolute inset-0 rounded-2xl ring-1 ring-inset ring-black/5 pointer-events-none"></div>
+                  <!-- Floating Mini Badge Status -->
+                  <div class="absolute top-3 right-3 bg-white/95 backdrop-blur-md px-3 py-1 rounded-full shadow-md text-xs font-semibold text-blue-600 flex items-center gap-1.5 border border-sky-100">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span>Aktif</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating Info Card -->
+              <div class="absolute -bottom-5 -right-2 sm:-right-4 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl border border-sky-100 shadow-lg flex items-center gap-3 animate-soft-float">
+                <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center font-bold">
+                  <i data-lucide="compass" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="text-xs font-semibold text-slate-800">Prinsip Hidup</h4>
+                  <p class="text-[11px] text-slate-500">Belajar, Berbagi, & Tumbuh</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Ilustrasi & Highlight Nilai Diri -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Card 1 -->
+        <div class="glass-card rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-200">
+          <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center mb-4">
+            <i data-lucide="palette" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-800 mb-2">Desain yang Bersih</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Menyukai tata letak yang rapi, tipografi yang nyaman dipandang, dan harmoni warna yang tenang agar setiap orang merasa nyaman menjelajahi karya.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass-card rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-200">
+          <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center mb-4">
+            <i data-lucide="code-2" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-800 mb-2">Eksplorasi Teknologi</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Terus memperbarui wawasan digital, memadukan logika terstruktur dengan penyelesaian masalah secara kreatif dan sistematis.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass-card rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-200">
+          <div class="w-12 h-12 rounded-2xl bg-indigo-100 text-indigo-600 flex items-center justify-center mb-4">
+            <i data-lucide="coffee" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-800 mb-2">Komunikasi Santun</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Menghargai diskusi positif, kolaborasi yang sehat, serta hubungan kerja sama yang saling menginspirasi dan membangun.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Ilustrasi Ruang Kerja Estetik (SVG Vector Art) -->
+      <div class="glass-card rounded-3xl p-8 sm:p-10 border border-sky-100 flex flex-col md:flex-row items-center gap-8">
+        <div class="w-full md:w-1/2 space-y-4">
+          <div class="inline-flex items-center gap-2 text-xs font-bold text-blue-600 uppercase tracking-wider">
+            <i data-lucide="coffee" class="w-4 h-4"></i>
+            Ruang Berpikir & Berkarya
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-800">
+            Kreativitas Lahir dari Suasana yang Tenang
+          </h2>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Saya percaya bahwa ruang kerja yang menyenangkan serta pola pikir yang tenang mampu menghasilkan ide-ide segar. Dari secangkir minuman hangat hingga baris demi baris konsep, setiap detail dirawat dengan rasa ingin tahu yang tinggi.
+          </p>
+          <div class="pt-2">
+            <button data-navigate="profile-page" class="text-sm font-semibold text-blue-600 hover:text-blue-700 inline-flex items-center gap-1.5 group">
+              Lihat latar belakang selengkapnya
+              <i data-lucide="chevron-right" class="w-4 h-4 group-hover:translate-x-1 transition"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Ilustrasi Vektor SVG Workspace Estetik -->
+        <div class="w-full md:w-1/2 flex justify-center">
+          <svg viewBox="0 0 500 320" class="w-full max-w-md h-auto" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="deskGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#e2e8f0"/>
+                <stop offset="100%" stop-color="#cbd5e1"/>
+              </linearGradient>
+              <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#38bdf8"/>
+                <stop offset="100%" stop-color="#2563eb"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Latar Aksen Bulat Lembut -->
+            <circle cx="250" cy="160" r="130" fill="#f0f7ff"/>
+            <circle cx="340" cy="120" r="70" fill="#e0f2fe" opacity="0.6"/>
+
+            <!-- Meja Kerja Minimalis -->
+            <path d="M40 260 L460 260 L440 275 L60 275 Z" fill="url(#deskGrad)"/>
+            <rect x="70" y="275" width="12" height="40" rx="3" fill="#94a3b8"/>
+            <rect x="418" y="275" width="12" height="40" rx="3" fill="#94a3b8"/>
+
+            <!-- Layar Komputer / Monitor -->
+            <rect x="180" y="90" width="140" height="95" rx="8" fill="#1e293b"/>
+            <rect x="185" y="95" width="130" height="85" rx="5" fill="url(#screenGrad)"/>
+            <!-- Coding / Desain line pada layar -->
+            <rect x="195" y="108" width="50" height="6" rx="3" fill="#ffffff" opacity="0.9"/>
+            <rect x="195" y="120" width="80" height="5" rx="2.5" fill="#bae6fd"/>
+            <rect x="195" y="130" width="70" height="5" rx="2.5" fill="#bae6fd"/>
+            <rect x="195" y="140" width="95" height="5" rx="2.5" fill="#bae6fd"/>
+            <circle cx="295" cy="115" r="10" fill="#ffffff" opacity="0.8"/>
+            <!-- Stand Monitor -->
+            <rect x="242" y="185" width="16" height="35" fill="#64748b"/>
+            <path d="M225 220 L275 220 L270 225 L230 225 Z" fill="#475569"/>
+
+            <!-- Keyboard & Mouse -->
+            <rect x="190" y="235" width="80" height="12" rx="3" fill="#94a3b8"/>
+            <rect x="290" y="237" width="16" height="10" rx="4" fill="#94a3b8"/>
+
+            <!-- Tanaman Hias Pot Estetik -->
+            <path d="M100 240 L120 240 L115 260 L105 260 Z" fill="#93c5fd"/>
+            <!-- Daun Hijau Segar -->
+            <path d="M110 240 C100 220, 80 220, 85 205 C95 210, 105 225, 110 240 Z" fill="#38bdf8"/>
+            <path d="M110 240 C120 215, 140 215, 135 200 C125 210, 115 225, 110 240 Z" fill="#0284c7"/>
+
+            <!-- Cangkir Kopi Hangat -->
+            <rect x="360" y="238" width="22" height="22" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+            <path d="M382 243 C388 243, 388 252, 382 254" fill="none" stroke="#94a3b8" stroke-width="2"/>
+            <!-- Uap Kopi Lembut -->
+            <path d="M366 230 Q369 224 366 218" stroke="#60a5fa" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M373 230 Q376 224 373 218" stroke="#60a5fa" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+            <!-- Buku Bertumpuk Rapi -->
+            <rect x="80" y="225" width="40" height="7" rx="1.5" fill="#3b82f6"/>
+            <rect x="84" y="217" width="34" height="7" rx="1.5" fill="#60a5fa"/>
+
+            <!-- Lampu Meja Estetik -->
+            <path d="M390 260 L410 260" stroke="#64748b" stroke-width="3"/>
+            <path d="M400 260 L400 170 L370 150" fill="none" stroke="#64748b" stroke-width="3"/>
+            <path d="M355 140 L385 160 L365 170 Z" fill="#38bdf8"/>
+            <!-- Cahaya Lampu -->
+            <polygon points="360,170 330,250 400,250 375,170" fill="#fef08a" opacity="0.25"/>
+          </svg>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- =================================================== -->
+    <!-- 2. HALAMAN PROFIL (DATA DIRI)                       -->
+    <!-- =================================================== -->
+    <section id="profile-page" class="page-view space-y-12">
+      
+      <!-- Profile Header Banner -->
+      <div class="glass-card rounded-3xl p-8 sm:p-10 border border-sky-100">
+        <div class="max-w-3xl space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold uppercase">
+            <i data-lucide="sparkle" class="w-3.5 h-3.5"></i>
+            Halaman Profil Lengkap
+          </div>
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-800">
+            Mengenal Satria Wira Yudha Lebih Dekat
+          </h1>
+          <p class="text-slate-600 leading-relaxed text-base">
+            Berikut adalah rangkuman mengenai latar belakang, prinsip kerja, keahlian teknis, serta hal-hal yang menjadi kegemaran saya sehari-hari. Disusun dengan bahasa yang santai namun tetap terstruktur dan profesional.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tentang Diri & Narasi -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left: Profil Ringkas Card -->
+        <div class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 rounded-2xl overflow-hidden ring-2 ring-blue-300 shadow-md shadow-blue-500/20 flex-shrink-0 bg-slate-100">
+              <img src="assets/profile.jpg" alt="Satria Wira Yudha" class="w-full h-full object-cover object-top">
+            </div>
+            <div>
+              <h2 class="text-lg font-bold text-slate-800">Satria Wira Yudha</h2>
+              <p class="text-xs text-blue-600 font-medium">Kreator Digital & Web Enthusiast</p>
+            </div>
+          </div>
+
+          <div class="space-y-3 pt-2 text-sm">
+            <div class="flex justify-between items-center py-2 border-b border-sky-100">
+              <span class="text-slate-500 flex items-center gap-2">
+                <i data-lucide="user" class="w-4 h-4 text-blue-500"></i>
+                Nama Lengkap
+              </span>
+              <span class="font-semibold text-slate-800">Satria Wira Yudha</span>
+            </div>
+            <div class="flex justify-between items-center py-2 border-b border-sky-100">
+              <span class="text-slate-500 flex items-center gap-2">
+                <i data-lucide="tag" class="w-4 h-4 text-blue-500"></i>
+                Nama Panggilan
+              </span>
+              <span class="font-semibold text-slate-800">Satria</span>
+            </div>
+            <div class="flex justify-between items-center py-2 border-b border-sky-100">
+              <span class="text-slate-500 flex items-center gap-2">
+                <i data-lucide="calendar" class="w-4 h-4 text-blue-500"></i>
+                Tanggal Lahir (TTL)
+              </span>
+              <span class="font-semibold text-slate-800">23 Desember 2010</span>
+            </div>
+            <div class="flex justify-between items-center py-2 border-b border-sky-100">
+              <span class="text-slate-500 flex items-center gap-2">
+                <i data-lucide="smile" class="w-4 h-4 text-blue-500"></i>
+                Status Aktivitas
+              </span>
+              <span class="font-semibold text-slate-700">Aktif & Terbuka Ide Baru</span>
+            </div>
+            <div class="flex justify-between items-center py-2 border-b border-sky-100">
+              <span class="text-slate-500 flex items-center gap-2">
+                <i data-lucide="languages" class="w-4 h-4 text-blue-500"></i>
+                Bahasa Komunikasi
+              </span>
+              <span class="font-semibold text-slate-700">Indonesia & Inggris</span>
+            </div>
+            <div class="flex justify-between items-center py-2 border-b border-sky-100">
+              <span class="text-slate-500 flex items-center gap-2">
+                <i data-lucide="heart" class="w-4 h-4 text-blue-500"></i>
+                Fokus Minat
+              </span>
+              <span class="font-semibold text-slate-700">Web, Desain, & Teknologi</span>
+            </div>
+            <div class="flex justify-between items-center py-2">
+              <span class="text-slate-500 flex items-center gap-2">
+                <i data-lucide="shield-check" class="w-4 h-4 text-blue-500"></i>
+                Privasi Terjaga
+              </span>
+              <span class="font-semibold text-emerald-600">Aman (Tanpa Kontak Privat)</span>
+            </div>
+          </div>
+
+          <!-- Kutipan Favorit -->
+          <div class="p-4 rounded-2xl bg-gradient-to-br from-blue-50 to-sky-50/50 border border-blue-100 text-xs text-slate-600 italic leading-relaxed">
+            "Kecilkan rasa ragu, perbesar rasa ingin tahu. Setiap karya berharga dimulai dari langkah sederhana yang konsisten."
+          </div>
+        </div>
+
+        <!-- Right: Cerita Naratif -->
+        <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+          <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2">
+            <i data-lucide="book-open" class="w-6 h-6 text-blue-600"></i>
+            Cerita & Perjalanan Satria
+          </h2>
+
+          <div class="space-y-4 text-slate-600 text-sm leading-relaxed">
+            <p>
+              Salam kenal! Saya <strong>Satria Wira Yudha</strong>, seorang antusias di dunia teknologi dan desain kreatif yang selalu tertarik memahami bagaimana sebuah ide dapat bertransformasi menjadi karya digital yang fungsional sekaligus sedap dipandang.
+            </p>
+            <p>
+              Dalam keseharian, saya terbiasa belajar secara mandiri, mengulik ragam teknologi web modern, mengeksplorasi antarmuka yang ramah pengguna, dan menyusun konten dengan narasi yang mudah dipahami. Saya percaya perpaduan antara logika berpikir dan kepekaan rasa estetika dapat melahirkan karya yang berkesan.
+            </p>
+            <p>
+              Saya senang berdiskusi mengenai proyek-proyek inovatif, bertukar wawasan tentang teknologi terkini, maupun sekadar berbagi pengalaman seputar produktivitas dan proses berkarya.
+            </p>
+          </div>
+
+          <!-- Highlight Karakter Diri -->
+          <div class="pt-4 grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <div class="p-3 rounded-xl bg-white border border-sky-100 text-center">
+              <span class="text-xs text-slate-400 block mb-1">Karakter</span>
+              <span class="text-xs font-bold text-slate-700">Teliti & Rapi</span>
+            </div>
+            <div class="p-3 rounded-xl bg-white border border-sky-100 text-center">
+              <span class="text-xs text-slate-400 block mb-1">Pendekatan</span>
+              <span class="text-xs font-bold text-slate-700">Solutif & Tenang</span>
+            </div>
+            <div class="p-3 rounded-xl bg-white border border-sky-100 text-center">
+              <span class="text-xs text-slate-400 block mb-1">Semangat</span>
+              <span class="text-xs font-bold text-slate-700">Continuous Learner</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Keahlian & Keterampilan -->
+      <div class="glass-card rounded-3xl p-8 border border-sky-100 space-y-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2">
+              <i data-lucide="layers" class="w-6 h-6 text-blue-600"></i>
+              Keahlian & Bidang yang Dikuasai
+            </h2>
+            <p class="text-sm text-slate-500 mt-1">
+              Ragam instrumen kerja, teknologi, dan kompetensi yang saya gunakan secara berkala.
+            </p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold self-start sm:self-auto">
+            Terus Bertumbuh
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+          <!-- Skill Category 1 -->
+          <div class="p-5 rounded-2xl bg-white/80 border border-sky-100 space-y-4">
+            <h3 class="font-bold text-slate-800 text-sm flex items-center gap-2">
+              <i data-lucide="code" class="w-4 h-4 text-blue-500"></i>
+              Fondasi Web & Frontend
+            </h3>
+            
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-xs font-medium mb-1">
+                  <span class="text-slate-700">HTML5 Semantik & Modern CSS</span>
+                  <span class="text-blue-600">92%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                  <div class="h-full bg-blue-500 rounded-full" style="width: 92%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-medium mb-1">
+                  <span class="text-slate-700">Tailwind CSS & Styling Responsive</span>
+                  <span class="text-blue-600">88%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                  <div class="h-full bg-sky-500 rounded-full" style="width: 88%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-medium mb-1">
+                  <span class="text-slate-700">JavaScript Interaktif (ES6+)</span>
+                  <span class="text-blue-600">80%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                  <div class="h-full bg-indigo-500 rounded-full" style="width: 80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category 2 -->
+          <div class="p-5 rounded-2xl bg-white/80 border border-sky-100 space-y-4">
+            <h3 class="font-bold text-slate-800 text-sm flex items-center gap-2">
+              <i data-lucide="layout" class="w-4 h-4 text-blue-500"></i>
+              Desain Antarmuka & Alat Kreatif
+            </h3>
+            
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-xs font-medium mb-1">
+                  <span class="text-slate-700">UI/UX Layouting & Wireframing</span>
+                  <span class="text-blue-600">85%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                  <div class="h-full bg-blue-500 rounded-full" style="width: 85%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-medium mb-1">
+                  <span class="text-slate-700">Pemilihan Palet Warna & Tipografi</span>
+                  <span class="text-blue-600">90%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                  <div class="h-full bg-sky-500 rounded-full" style="width: 90%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-medium mb-1">
+                  <span class="text-slate-700">Deploy & Hosting (Vercel, Git)</span>
+                  <span class="text-blue-600">85%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                  <div class="h-full bg-indigo-500 rounded-full" style="width: 85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Badges Keahlian Pendukung -->
+        <div>
+          <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider block mb-3">Keahlian Tambahan & Karakter Kerja:</span>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-blue-50 text-blue-700 text-xs font-medium border border-blue-100">Clean Code</span>
+            <span class="px-3 py-1.5 rounded-xl bg-blue-50 text-blue-700 text-xs font-medium border border-blue-100">Manajemen Waktu</span>
+            <span class="px-3 py-1.5 rounded-xl bg-blue-50 text-blue-700 text-xs font-medium border border-blue-100">Penyelesaian Masalah</span>
+            <span class="px-3 py-1.5 rounded-xl bg-blue-50 text-blue-700 text-xs font-medium border border-blue-100">Komunikasi Tertulis</span>
+            <span class="px-3 py-1.5 rounded-xl bg-blue-50 text-blue-700 text-xs font-medium border border-blue-100">Desain Minimalis</span>
+            <span class="px-3 py-1.5 rounded-xl bg-blue-50 text-blue-700 text-xs font-medium border border-blue-100">Adaptabilitas</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Linimasa Jejak Belajar & Perjalanan -->
+      <div class="glass-card rounded-3xl p-8 border border-sky-100 space-y-8">
+        <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2">
+          <i data-lucide="milestone" class="w-6 h-6 text-blue-600"></i>
+          Linimasa Perjalanan & Tonggak Pencapaian
+        </h2>
+
+        <div class="relative border-l-2 border-blue-200 ml-4 pl-6 space-y-8">
+          
+          <!-- Milestone 1 -->
+          <div class="relative group">
+            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-blue-600 border-4 border-white shadow"></div>
+            <div class="space-y-1">
+              <span class="text-xs font-bold text-blue-600 uppercase tracking-wider">Tahap Saat Ini</span>
+              <h3 class="text-base font-bold text-slate-800">Mendalami Arsitektur Modern & Eksplorasi Antarmuka</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Fokus merancang aplikasi dan antarmuka web interaktif yang estetik, ringan, serta dapat di-deploy dengan cepat menggunakan Vercel.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 2 -->
+          <div class="relative group">
+            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-sky-400 border-4 border-white shadow"></div>
+            <div class="space-y-1">
+              <span class="text-xs font-bold text-sky-600 uppercase tracking-wider">Fondasi Kuat</span>
+              <h3 class="text-base font-bold text-slate-800">Mempelajari Prinsip Desain UI/UX & Pemrograman</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Mengeksplorasi tata letak visual, konsistensi warna, tipografi, dan menulis kode yang bersih serta terstruktur rapi.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 3 -->
+          <div class="relative group">
+            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-indigo-400 border-4 border-white shadow"></div>
+            <div class="space-y-1">
+              <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Awal Mula & Latar Belakang</span>
+              <h3 class="text-base font-bold text-slate-800">Tumbuh Bersama Perkembangan Dunia Digital</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Lahir pada 23 Desember 2010, ketertarikan terhadap teknologi komputer dan desain kreatif telah berkembang sejak dini, mendorong semangat untuk terus belajar dan berkarya.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Hobi & Kegemaran Santai -->
+      <div class="glass-card rounded-3xl p-8 border border-sky-100 space-y-6">
+        <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2">
+          <i data-lucide="sparkles" class="w-6 h-6 text-blue-600"></i>
+          Hal yang Disukai di Waktu Luang
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          
+          <div class="p-4 rounded-2xl bg-white border border-sky-100 shadow-sm flex items-start gap-3">
+            <div class="p-2.5 rounded-xl bg-blue-50 text-blue-600">
+              <i data-lucide="book" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-800 text-sm">Membaca Buku</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Topik teknologi, pengembangan diri, dan inovasi.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-white border border-sky-100 shadow-sm flex items-start gap-3">
+            <div class="p-2.5 rounded-xl bg-sky-50 text-sky-600">
+              <i data-lucide="headphones" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-800 text-sm">Mendengar Musik</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Alunan lofi & instrumental akustik yang menenangkan.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-white border border-sky-100 shadow-sm flex items-start gap-3">
+            <div class="p-2.5 rounded-xl bg-indigo-50 text-indigo-600">
+              <i data-lucide="camera" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-800 text-sm">Fotografi Estetik</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Menangkap sudut kota, langit biru, dan momen sederhana.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-white border border-sky-100 shadow-sm flex items-start gap-3">
+            <div class="p-2.5 rounded-xl bg-emerald-50 text-emerald-600">
+              <i data-lucide="compass" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-800 text-sm">Eksplorasi Baru</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Menemukan tempat ngopi tenang untuk menulis ide.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- =================================================== -->
+    <!-- 3. HALAMAN KONTAK (INTERAKSI & MEDIA SOSIAL)        -->
+    <!-- =================================================== -->
+    <section id="contact-page" class="page-view space-y-12">
+      
+      <!-- Contact Header Banner -->
+      <div class="glass-card rounded-3xl p-8 sm:p-10 border border-sky-100">
+        <div class="max-w-3xl space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold uppercase">
+            <i data-lucide="send" class="w-3.5 h-3.5"></i>
+            Ruang Komunikasi & Jejaring
+          </div>
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-800">
+            Terhubung dengan Satria Wira Yudha
+          </h1>
+          <p class="text-slate-600 leading-relaxed text-base">
+            Punya ide menarik, ajakan berkolaborasi, atau sekadar ingin menyapa Satria? Silakan kirimkan pesan melalui formulir di bawah ini atau terhubung langsung melalui kanal media sosial resmi saya.
+          </p>
+          <div class="inline-flex items-center gap-2 text-xs font-medium text-blue-700 bg-blue-50/80 px-3 py-1.5 rounded-xl border border-blue-200/50">
+            <i data-lucide="sparkles" class="w-4 h-4 text-blue-600"></i>
+            <span>Ruang interaksi ramah: Terhubung secara praktis melalui formulir pesan cepat dan platform media sosial di bawah ini.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Formulir Kirim Pesan Interaktif -->
+        <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+          <div class="flex items-center justify-between">
+            <h2 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+              <i data-lucide="message-square-plus" class="w-5 h-5 text-blue-600"></i>
+              Kirim Pesan untuk Satria
+            </h2>
+            <span class="text-xs text-slate-400">Mudah & Langsung</span>
+          </div>
+
+          <form id="contact-form" class="space-y-4">
+            <div>
+              <label for="input-nama" class="block text-xs font-semibold text-slate-700 mb-1.5">
+                Nama / Panggilan Anda <span class="text-blue-500">*</span>
+              </label>
+              <div class="relative">
+                <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                  <i data-lucide="user" class="w-4 h-4"></i>
+                </div>
+                <input 
+                  type="text" 
+                  id="input-nama" 
+                  required
+                  placeholder="Misal: Rekan Komunitas / Sahabat" 
+                  class="w-full pl-10 pr-4 py-3 rounded-xl bg-white border border-sky-200/80 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition"
+                >
+              </div>
+            </div>
+
+            <div>
+              <label for="input-kategori" class="block text-xs font-semibold text-slate-700 mb-1.5">
+                Tujuan Pesan
+              </label>
+              <div class="relative">
+                <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                  <i data-lucide="tag" class="w-4 h-4"></i>
+                </div>
+                <select 
+                  id="input-kategori" 
+                  class="w-full pl-10 pr-4 py-3 rounded-xl bg-white border border-sky-200/80 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition appearance-none"
+                >
+                  <option value="Sapaan Hangat">👋 Sapaan Ramah / Networking</option>
+                  <option value="Diskusi Ide">💡 Diskusi Ide & Kolaborasi</option>
+                  <option value="Apresiasi">✨ Masukan & Apresiasi</option>
+                  <option value="Lainnya">📌 Lain-lain</option>
+                </select>
+                <div class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-slate-400">
+                  <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <label for="input-pesan" class="block text-xs font-semibold text-slate-700 mb-1.5">
+                Isi Pesan <span class="text-blue-500">*</span>
+              </label>
+              <div class="relative">
+                <div class="absolute top-3.5 left-3.5 pointer-events-none text-slate-400">
+                  <i data-lucide="align-left" class="w-4 h-4"></i>
+                </div>
+                <textarea 
+                  id="input-pesan" 
+                  rows="4" 
+                  required
+                  placeholder="Tuliskan pesan ramah, ide, atau tanggapan Anda untuk Satria di sini..." 
+                  class="w-full pl-10 pr-4 py-3 rounded-xl bg-white border border-sky-200/80 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition resize-none"
+                ></textarea>
+              </div>
+            </div>
+
+            <button 
+              type="submit" 
+              class="w-full py-3.5 rounded-xl bg-gradient-to-r from-blue-600 to-sky-500 text-white font-semibold text-sm shadow-md shadow-blue-500/20 hover:shadow-lg hover:shadow-blue-500/30 hover:opacity-95 transition flex items-center justify-center gap-2"
+            >
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>Kirimkan Pesan Anda</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Kanal Media Sosial & Buku Tamu Interaktif -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- Kanal Media Sosial -->
+          <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-4">
+            <h2 class="text-lg font-bold text-slate-800 flex items-center gap-2">
+              <i data-lucide="globe" class="w-5 h-5 text-blue-600"></i>
+              Jejaring & Media Sosial
+            </h2>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Temukan saya di platform digital berikut untuk melihat karya, pemikiran singkat, dan aktivitas sehari-hari:
+            </p>
+
+            <div class="grid grid-cols-2 gap-3 pt-2">
+              
+              <!-- GitHub -->
+              <a href="https://github.com/satriawirayudha" target="_blank" rel="noopener noreferrer" class="p-3 rounded-2xl bg-white border border-sky-100 hover:border-blue-300 hover:bg-blue-50/50 transition flex items-center gap-2.5 group">
+                <div class="w-8 h-8 rounded-xl bg-slate-900 text-white flex items-center justify-center text-xs group-hover:scale-110 transition">
+                  <i data-lucide="github" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <span class="block text-xs font-bold text-slate-800">GitHub</span>
+                  <span class="text-[10px] text-slate-400">@satriawirayudha</span>
+                </div>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://linkedin.com/in/satriawirayudha" target="_blank" rel="noopener noreferrer" class="p-3 rounded-2xl bg-white border border-sky-100 hover:border-blue-300 hover:bg-blue-50/50 transition flex items-center gap-2.5 group">
+                <div class="w-8 h-8 rounded-xl bg-blue-600 text-white flex items-center justify-center text-xs group-hover:scale-110 transition">
+                  <i data-lucide="linkedin" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <span class="block text-xs font-bold text-slate-800">LinkedIn</span>
+                  <span class="text-[10px] text-slate-400">Satria Wira Yudha</span>
+                </div>
+              </a>
+
+              <!-- Instagram -->
+              <a href="https://instagram.com/satriawirayudha" target="_blank" rel="noopener noreferrer" class="p-3 rounded-2xl bg-white border border-sky-100 hover:border-blue-300 hover:bg-blue-50/50 transition flex items-center gap-2.5 group">
+                <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 text-white flex items-center justify-center text-xs group-hover:scale-110 transition">
+                  <i data-lucide="instagram" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <span class="block text-xs font-bold text-slate-800">Instagram</span>
+                  <span class="text-[10px] text-slate-400">@satriawirayudha</span>
+                </div>
+              </a>
+
+              <!-- X / Twitter -->
+              <a href="https://twitter.com/satriawirayudha" target="_blank" rel="noopener noreferrer" class="p-3 rounded-2xl bg-white border border-sky-100 hover:border-blue-300 hover:bg-blue-50/50 transition flex items-center gap-2.5 group">
+                <div class="w-8 h-8 rounded-xl bg-slate-800 text-white flex items-center justify-center text-xs group-hover:scale-110 transition">
+                  <i data-lucide="twitter" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <span class="block text-xs font-bold text-slate-800">X (Twitter)</span>
+                  <span class="text-[10px] text-slate-400">@satriawirayudha</span>
+                </div>
+              </a>
+
+            </div>
+          </div>
+
+          <!-- Papan Buku Tamu / Pesan Terakhir -->
+          <div class="glass-card rounded-3xl p-6 border border-sky-100 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-slate-800 text-sm flex items-center gap-2">
+                <i data-lucide="inbox" class="w-4 h-4 text-blue-600"></i>
+                Pesan Hangat untuk Satria
+              </h3>
+              <span class="text-[11px] text-blue-600 font-medium">Tersimpan</span>
+            </div>
+            
+            <div id="message-list" class="space-y-3 max-h-64 overflow-y-auto pr-1">
+              <!-- Pesan interaktif dimuat otomatis via JS -->
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="mt-auto border-t border-sky-100 bg-white/70 backdrop-blur-md py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5">
+        <div class="w-7 h-7 rounded-lg overflow-hidden ring-1 ring-blue-300 shadow-sm flex items-center justify-center flex-shrink-0">
+          <img src="assets/profile.jpg" alt="Satria Wira Yudha" class="w-full h-full object-cover object-top">
+        </div>
+        <p class="text-xs text-slate-500">
+          © 2026 <span class="font-semibold text-slate-700">Satria Wira Yudha</span>. Dibuat dengan sentuhan warna biru santai & estetik. Siap dipublikasikan di <span class="font-semibold text-slate-700">Vercel</span>.
+        </p>
+      </div>
+
+      <div class="flex items-center gap-4 text-xs text-slate-400">
+        <a href="#home-page" data-navigate="home-page" class="hover:text-blue-600 transition">Beranda</a>
+        <span>•</span>
+        <a href="#profile-page" data-navigate="profile-page" class="hover:text-blue-600 transition">Profil</a>
+        <span>•</span>
+        <a href="#contact-page" data-navigate="contact-page" class="hover:text-blue-600 transition">Kontak</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= TOAST NOTIFICATION ================= -->
+  <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 pointer-events-none transition-all duration-300 max-w-sm">
+    <div class="bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-xl flex items-center gap-3 border border-slate-700">
+      <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center text-white flex-shrink-0">
+        <i data-lucide="check" class="w-4 h-4"></i>
+      </div>
+      <p id="toast-message" class="text-xs font-medium leading-relaxed"></p>
+    </div>
+  </div>
+
+  <!-- Main JavaScript App -->
+  <script src="js/app.js"></script>
+</body>
+</html>
